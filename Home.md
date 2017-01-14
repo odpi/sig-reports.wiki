@@ -24,6 +24,12 @@ After a SIG is proposed on the ODPi technical mailing list the next phase is a d
 ### 3. SIG operational
 
 After a SIG gets approved by a TSC it is considered operational and will be expected to produce a report as part of the upcoming ODPi release. As any release work, this is tracked by an umbrella issue recorded in the [ODPi JIRA](https://jira.odpi.org) and committed to the next ODPi release version. SIG members start with having access to the same set of collaboration tools that PMCs have access to:
-   * [ODPi GitHub organization](https://github.com/odpi)
-   * [ODPi GitHub wiki](https://github.com/odpi/specs/wiki)
-   * ODPi technical mailing list
+   * [ODPi GitHub](https://github.com/odpi/sig-reports)
+   * [ODPi GitHub wiki](https://github.com/odpi/sig-reports/wiki)
+   * ODPi technical mailing list odpi-technical@lists.odpi.org
+
+It is up to the SIG's champion to request additional resources (such as dedicated mailing lists, etc.) as needed. It is recommended that a SIG champion establishes a regular syncup (in form of a con-call or a hangout) with the rest of the group to
+
+### 4. SIG report
+
+SIGs are currently expected to produce reports as part of the biannual ODPi release cycle. The reports can be accompanied by any number of additional release artifacts such as validation testsuites, documentation and anything that a group can think of but reports are a must. A SIG report is expected to be a documented checked into the SIGs GitHub repo and tagged for a release. A report needs to details SIG findings and recommend additional course of action. After each release TSC is expected to review all of the SIG reports and act according to their recommendations.
