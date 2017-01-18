@@ -41,6 +41,7 @@ We plan to produce recommendations requiring little to know awareness at the ISV
 # SIG membership
   * Roman Shaposhnik, Linux Foundation (SIG Champion)
   * Vineet Goel, Pivotal
+  * Alan Gates, Hortonworks
   * Raj Desai, IBM
 
 # Deliverables
