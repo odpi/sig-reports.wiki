@@ -4,7 +4,7 @@ Data security and governance SIG is providing a place for the industry experts t
 
 At the platform level we plan on giving advice and validation capabilities for:
    * Administration (how do I set and monitor cluster policies)
-   * Authentication (how do I make sure users in a multi-tenant environment are who they say they are)
+   * Authentication (how do I make sure users in a multi-tenant environment are who they say they are). This includes both Hadoop-level and system-level extensible authentication.
    * Authorization (given a trusted user identity what actions are allowed for that user)
    * Audit (given a trusted user identity what was a set of actions performed by that identity)
    * Data Protection (what are the ways of encrypting data at rest and over-the-wire)
