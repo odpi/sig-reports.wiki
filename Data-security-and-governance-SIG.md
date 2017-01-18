@@ -18,16 +18,33 @@ At the platform level we plan on giving advice and validation capabilities for:
    * Data Protection
      * effective end-to-end (at rest and over-the-wire) data encryption practicies
      * secure Key Management
+       * private keys for various certificates
+       * pre-shared secrets such as passwords, etc.
+       * Java keystores
      * integration with best-of-breed industry recommendations on encryption including hardware assisted encryption
      * semantic data protection (HDFS, HBase, Hive, logs, etc.)
 
-At the solutions level we plan 
+At the solutions level we plan to mainly address the areas of:
+   * Information lifecycle management as it relates to setting policies around data sets capabilities to do:
+     * ETL
+     * archiving (including glacial storage)
+     * purging and eviction
+     * secure disaster recovery and guaranteeing business continuity
+   * Data lineage
+   * Data privacy
+     * monitoring, alerting and de-identifying sensitive and PII datasets
+     * masking, redacting and maintaining common data definitions
+   * Integrated anomaly detection and compliance monitoring
 
 We plan to produce recommendations requiring little to know awareness at the ISV application level. Our goal is to achieve a truly transparent security model for Hadoop data lakes.
 
 # SIG membership
   * Roman Shaposhnik, Linux Foundation (SIG Champion)
   * Vineet Goel, Pivotal
+
+# Deliverables
+
+# Regular meeting details
 
 # Upstream Apache projects to consider
   * Apache Ranger
