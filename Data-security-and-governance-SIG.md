@@ -43,6 +43,8 @@ We plan to produce recommendations requiring little to know awareness at the ISV
   * Vineet Goel, Pivotal
   * Alan Gates, Hortonworks
   * Raj Desai, IBM
+  * Sampada Basarkar, IBM
+  * Pierre Regazzoni, IBM
 
 # Deliverables
 
