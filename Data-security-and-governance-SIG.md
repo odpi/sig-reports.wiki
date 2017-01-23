@@ -42,6 +42,8 @@ We plan to produce recommendations requiring little to know awareness at the ISV
   * Roman Shaposhnik, Linux Foundation (SIG Champion)
   * Vineet Goel, Pivotal
   * Alan Gates, Hortonworks
+  * Selvamohan Neethiraj, Hortonworks
+  * Larry McCay, Hortonworks
   * Raj Desai, IBM
   * Sampada Basarkar, IBM
   * Pierre Regazzoni, IBM
