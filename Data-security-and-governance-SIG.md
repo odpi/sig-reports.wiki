@@ -47,6 +47,7 @@ We plan to produce recommendations requiring little to know awareness at the ISV
   * Raj Desai, IBM
   * Sampada Basarkar, IBM
   * Pierre Regazzoni, IBM
+  * Nisanth Simon, IBM
 
 # Deliverables
 
