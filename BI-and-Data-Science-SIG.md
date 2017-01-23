@@ -1,14 +1,13 @@
-# Introduction
-
-## Mission
+# Mission
 * Increase the interoperability for the BI vendors on Hadoop 
 * Propose an objective benchmark to evaluate the effectiveness of BI Tools on Hadoop
 * Promote practical guidelines on how to run Data Science model on Hadoop
 
+# Introduction
 Technology around Business Intelligence (BI) has been developed since 1990s. Most of the BI tools was built because of the sprout of Relation Database Management System (RDBMS). After many years of development and evolution, BI is now a pretty mature area that most modern corporations embrace.
 
 As Hadoop becomes more and more popular, organizations start to invest on this new technology in the hope of gaining more business value. Though there are a lot of fundamental differences between traditional RDBMS and Hadoop, they also have a lot of similarities. Moreover, it’s almost almost impossible for existing BI vendors to ignore RDBMS to dive completely into Hadoop. Hence considering both in the roadmap is inevitable.
 
-Therefore the goal of this SIG is help for bridging the gap so that BI Tool can sit harmoniously on top of Hadoop and RDBMS, yet providing the same, or even more, business insight to the BI users who has also Hadoop in the backend. From BI Vendor perspective, this SIG should help to find out an effective way for connecting and querying Hadoop without reinvent the wheel. From BI user perspective, this SIG should help to provide an objective guideline for evaluating the effective of a BI solution, and/or other related “middleman” technologies such as Apache Drill, Presto, Impala, Phoenix… etc 
+Therefore this SIG is help for bridging the gap so that BI Tool can sit harmoniously on top of Hadoop and RDBMS, yet providing the same, or even more, business insight to the BI users who has also Hadoop in the backend. From BI Vendor perspective, this SIG should help to find out an effective way for connecting and querying Hadoop without reinvent the wheel. From BI user perspective, this SIG should help to provide an objective guideline for evaluating the effective of a BI solution, and/or other related “middleman” technologies such as Apache Drill, Presto, Impala, Phoenix… etc 
 
 Finally, statistical/data science models can now run on Hadoop much more cost effective than years ago. This result in fostering the convergence of traditional BI and Data Science disciplines (Machine Learning, Artificial Intelligence... etc). Hence, this SIG will also explore how this phenomenon is going to impact the Hadoop standard. 
