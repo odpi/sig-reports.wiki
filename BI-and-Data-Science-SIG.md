@@ -11,3 +11,7 @@ As Hadoop becomes more and more popular, organizations start to invest on this n
 Therefore this SIG is help for bridging the gap so that BI Tool can sit harmoniously on top of Hadoop and RDBMS, yet providing the same, or even more, business insight to the BI users who has also Hadoop in the backend. From BI Vendor perspective, this SIG should help to find out an effective way for connecting and querying Hadoop without reinvent the wheel. From BI user perspective, this SIG should help to provide an objective guideline for evaluating the effective of a BI solution, and/or other related “middleman” technologies such as Apache Drill, Presto, Impala, Phoenix… etc 
 
 Finally, statistical/data science models can now run on Hadoop much more cost effective than years ago. This result in fostering the convergence of traditional BI and Data Science disciplines (Machine Learning, Artificial Intelligence... etc). Hence, this SIG will also explore how this phenomenon is going to impact the Hadoop standard. 
+
+# SIG membership
+  * Cupid Chan, 4C Decision (SIG Champion)
+  * Roman Shaposhnik, Linux Foundation
