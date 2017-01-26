@@ -15,3 +15,4 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
 # SIG membership
   * Cupid Chan, 4C Decision (SIG Champion)
   * Roman Shaposhnik, Linux Foundation
+  * Alan Gates, Hortonworks
