@@ -11,6 +11,7 @@ All it takes to have a SIG is a good idea and somebody willing to run with it. I
 # Current SIGs
   * [Data security and governance SIG](https://github.com/odpi/sig-reports/wiki/Data-security-and-governance-SIG)
   * [BI and Data Science SIG](https://github.com/odpi/sig-reports/wiki/BI-and-Data-Science-SIG)
+  * [Spark and Fast Data Analytics SIG](https://github.com/odpi/sig-reports/wiki/Spark-and-Fast-Data-Analytics-SIG)
  
 # A lifecycle of a SIG
 ### 1. SIG proposal
