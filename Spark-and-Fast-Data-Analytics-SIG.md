@@ -24,3 +24,5 @@ SIG will come up or propose optimal configuration for Spark on YARN.SIG will pro
 # SIG Membership
   * Pradeep Roy, IBM (SIG Champion)
   * Roman Shaposhnik, Linux Foundation
+  * Raj Desai, IBM
+  * Luciano Resende, IBM
