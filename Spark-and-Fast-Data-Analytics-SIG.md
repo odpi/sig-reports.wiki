@@ -20,3 +20,7 @@ The SIG will focus on creating heuristics on Spark application performance enhan
 SIG will come up or propose optimal configuration for Spark on YARN.SIG will propose on improvements in terms of logging and metrics on Spark itself.
   
 * For all the above work SIG will use the latest stable release for Spark.
+
+# SIG Membership
+  * Pradeep Roy, IBM (SIG Champion)
+  * Roman Shaposhnik, Linux Foundation
