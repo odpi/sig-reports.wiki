@@ -48,6 +48,9 @@ We plan to produce recommendations requiring little to know awareness at the ISV
   * Sampada Basarkar, IBM
   * Pierre Regazzoni, IBM
   * Nisanth Simon, IBM
+  * Mandy Chessell, IBM
+  * Nigel L Jones, IBM
+  * David Radley, IBM
 
 # Deliverables
 
