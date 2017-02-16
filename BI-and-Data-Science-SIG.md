@@ -18,3 +18,4 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
   * Alan Gates, Hortonworks
   * Ganesh Raju, Linaro
   * Raj Desai, IBM
+  * Tanping Wang, IBM
