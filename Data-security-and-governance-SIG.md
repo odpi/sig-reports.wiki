@@ -51,6 +51,7 @@ We plan to produce recommendations requiring little to know awareness at the ISV
   * Mandy Chessell, IBM
   * Nigel L Jones, IBM
   * David Radley, IBM
+  * Tanping Wang, IBM
 
 # Deliverables
 
