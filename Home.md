@@ -12,6 +12,12 @@ All it takes to have a SIG is a good idea and somebody willing to run with it. I
   * [Data security and governance SIG](https://github.com/odpi/sig-reports/wiki/Data-security-and-governance-SIG)
   * [BI and Data Science SIG](https://github.com/odpi/sig-reports/wiki/BI-and-Data-Science-SIG)
   * [Spark and Fast Data Analytics SIG](https://github.com/odpi/sig-reports/wiki/Spark-and-Fast-Data-Analytics-SIG)
+
+# How to join
+
+All current SIGs are open for new members to join. By default SIGs are using [odpi-technical mailing list](https://lists.odpi.org/archives/list/odpi-technical@lists.odpi.org/) for all on-line communications between the SIG members. This means that all you have to do to join a SIG is drop an email to the odpi-technical mailing list, introduce yourself and briefly describe why are you interested in the SIG activity. Include your GitHub ID in the introductory email so that a SIG Champion can add you to the GitHub group. That will allow you to edit wiki and update any kind of artifacts that SIG members are collectively maintaining on GitHub.
+
+If you would like to propose a new SIG - read on!
  
 # A lifecycle of a SIG
 ### 1. SIG proposal
