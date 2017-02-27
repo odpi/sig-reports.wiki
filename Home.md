@@ -9,6 +9,9 @@ A lot of times SIG scope and charter will ultimately be adopted by either an exi
 All it takes to have a SIG is a good idea and somebody willing to run with it. Interested? Read on!
 
 # Current SIGs
+
+Click on each SIG to find out membership, meeting times and browse through meeting notes
+
   * [Data security and governance SIG](https://github.com/odpi/sig-reports/wiki/Data-security-and-governance-SIG)
   * [BI and Data Science SIG](https://github.com/odpi/sig-reports/wiki/BI-and-Data-Science-SIG)
   * [Spark and Fast Data Analytics SIG](https://github.com/odpi/sig-reports/wiki/Spark-and-Fast-Data-Analytics-SIG)
