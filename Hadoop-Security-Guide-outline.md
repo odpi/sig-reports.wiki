@@ -11,6 +11,15 @@ This is based on:
    1. Introduction to Security
    1. Potential Security Risks
    1. Managing Security
+   1. Vulnerability Assessment
+      1. Thinking Like the Enemy
+      1. Defining Assessment and Testing
+      1. Evaluating the Tools
+   1. Security Threats
+      1. Threats to Data
+      1. Threats to ...
+   1. Common exploits and attacks
+   1. What to do when you get exploited
 
 2. Securing Ambari
    2. Setting up HTTPS with a self-signed certificate for the Ambari web interface
@@ -59,6 +68,7 @@ This is based on:
 
 8. Secure Install 
    8. Security Technical Implementation Guide (STIG)
+   8. OpenSCAP
    8. SELinux
    8. Private IP
    8. Non root install
@@ -85,6 +95,14 @@ This is based on:
 12. Writing secure applications for Hadoop
    12. Delegation tokens in Apache Hadoop  
    12. Take a look at Slider and how they handle long running services  
+
+13. Appendix
+   13. Encryption Standards
+      13. Synchronous Encryption
+      13. Public-key Encryption
+   13. Audit System Reference
+      13. Audit Event Fields
+      13. Audit Record Types
 
 # Outline #2 (this one is based on Hortonworks guide)
 
