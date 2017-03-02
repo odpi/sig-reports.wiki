@@ -23,6 +23,7 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
   * Ganesh Raju, Linaro
   * Raj Desai, IBM
   * Tanping Wang, IBM
+  * Tim Thorpe, IBM
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
