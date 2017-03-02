@@ -8,8 +8,8 @@
 * Most communication will be done by email and will minimize conference call meeting due to busy schedule of the members and hard to come up with a common time across different time zones
 
 # Meeting Notes
-[Kickoff Meeting 2017-02-20](https://github.com/odpi/sig-reports/wiki/BI-&-Data-Science-SIG-Meeting-Minutes-2017-02-20-2PM-EST)
-[Communication Archive](https://lists.odpi.org/archives/list/odpi-sig-bi@lists.odpi.org/)
+* [Kickoff Meeting 2017-02-20](https://github.com/odpi/sig-reports/wiki/BI-&-Data-Science-SIG-Meeting-Minutes-2017-02-20-2PM-EST)
+* [Communication Archive](https://lists.odpi.org/archives/list/odpi-sig-bi@lists.odpi.org/)
 
 # Introduction
 Technology around Business Intelligence (BI) has been developed since 1990s. Most of the BI tools was built because of the sprout of Relation Database Management System (RDBMS). After many years of development and evolution, BI is now a pretty mature area that most modern corporations embrace.
