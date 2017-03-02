@@ -21,13 +21,14 @@ Therefore this SIG is help for bridging the gap so that BI Tool can sit harmonio
 Finally, statistical/data science models can now run on Hadoop much more cost effective than years ago. This result in fostering the convergence of traditional BI and Data Science disciplines (Machine Learning, Artificial Intelligence... etc). Hence, this SIG will also explore how this phenomenon is going to impact the Hadoop standard. 
 
 # SIG membership
-  * Cupid Chan, 4C Decision (SIG Champion)
-  * Roman Shaposhnik, Linux Foundation
-  * Alan Gates, Hortonworks
-  * Ganesh Raju, Linaro
-  * Raj Desai, IBM
-  * Tanping Wang, IBM
-  * Tim Thorpe, IBM
+* Cupid Chan, 4C Decision (SIG Champion)
+* Roman Shaposhnik, Linux Foundation
+* Alan Gates, Hortonworks
+* Ganesh Raju, Linaro
+* Raj Desai, IBM
+* Tanping Wang, IBM
+* Tim Thorpe, IBM
+* Nitin Lamba, Ampool
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
