@@ -29,6 +29,7 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
 * Tanping Wang, IBM
 * Tim Thorpe, IBM
 * Nitin Lamba, Ampool
+* Frank McQuillan, Pivotal
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
