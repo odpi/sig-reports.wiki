@@ -4,7 +4,8 @@
 * Promote practical guidelines on how to run Data Science model on Hadoop
 
 # How to reach us
-* Please subscribe our mailing list for this SIG: https://lists.odpi.org/mailman3/lists/odpi-sig-bi.lists.odpi.org/ 
+* Subscribe our mailing list for this SIG: https://lists.odpi.org/mailman3/lists/odpi-sig-bi.lists.odpi.org/ 
+* Request access to Google Doc https://drive.google.com/open?id=1fjFG-UqjMxnzmXUgWGM8mok-NSPF_g4ARIuhw8iXyIc of which we will use to collaborate for our first deliverable.
 * Most communication will be done by email and will minimize conference call meeting due to busy schedule of the members and hard to come up with a common time across different time zones
 
 # Meeting Notes
