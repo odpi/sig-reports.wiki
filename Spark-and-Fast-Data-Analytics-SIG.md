@@ -29,3 +29,4 @@ SIG will come up or propose optimal configuration for Spark on YARN.SIG will pro
   * Jesse F Chen, IBM
   * Nitin Lamba, Ampool
   * Tanping Wang, IBM
+  * Bikas Saha, Hortonworks
