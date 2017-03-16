@@ -1,9 +1,9 @@
 **Attendee**
-Cupid Chan (4C Decision)
-Frank McQuillan (Pivotal)
-Moon Soo Lee (ZEPL)
-Tanping Wang (IBM)
-Susan Malaika (IBM)
+* Cupid Chan (4C Decision)
+* Frank McQuillan (Pivotal)
+* Moon Soo Lee (ZEPL)
+* Tanping Wang (IBM)
+* Susan Malaika (IBM)
 
 **Minutes**
 * Review the mission of the SIG
