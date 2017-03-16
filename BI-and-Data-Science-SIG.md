@@ -9,7 +9,7 @@
 * Most communication will be done by email and will minimize conference call meeting due to busy schedule of the members and hard to come up with a common time across different time zones
 
 # Meeting Notes
-* [2017-03-15 Meeting] (https://github.com/odpi/sig-reports/wiki/BI-&-Data-Science-SIG-Meeting-Minutes-2017-03-15-4:30PM-EST)
+* [2017-03-15 Meeting Minutes](https://github.com/odpi/sig-reports/wiki/BI-&-Data-Science-SIG-Meeting-Minutes-2017-03-15-4:30PM-EST)
 * [Kickoff Meeting 2017-02-20](https://github.com/odpi/sig-reports/wiki/BI-&-Data-Science-SIG-Meeting-Minutes-2017-02-20-2PM-EST)
 * [Communication Archive](https://lists.odpi.org/archives/list/odpi-sig-bi@lists.odpi.org/)
 
