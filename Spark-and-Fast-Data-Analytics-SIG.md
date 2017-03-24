@@ -3,6 +3,7 @@
 * Spark vs. Traditional Map Reduce – Which one is for you?
 * Why we need Spark Streaming over other Streaming services (Flume, Storm, Kafka)?  How do we make integration of Spark with these services easier for customers?
 * Provide guidelines and use cases for Spark and Fast Data Analytics
+* Provide guidelines for different Deployment methods for Spark on YARN, Mesos or Spark stand alone
 
 # Introduction
 
