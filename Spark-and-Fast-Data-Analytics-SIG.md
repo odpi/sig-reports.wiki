@@ -1,10 +1,10 @@
-#Mission
+# Mission
 * Increase the Spark and Fast Data Analytics interoperability between different vendors
 * Spark vs. Traditional Map Reduce – Which one is for you?
 * Why we need Spark Streaming over other Streaming services (Flume, Storm, Kafka)?  How do we make integration of Spark with these services easier for customers?
 * Provide guidelines and use cases for Spark and Fast Data Analytics
 
-#Introduction
+# Introduction
 
 With the increase in the popularity and usage of Hadoop and Spark the notion of Spark replacing Hadoop is getting its own popularity. But the answer to the above phrase is it depends, as Spark may totally replace Hadoop (Map-Reduce) for one particular use-case but not for all.
 
@@ -26,7 +26,6 @@ SIG will come up or propose optimal configuration for Spark on YARN.SIG will pro
   * Roman Shaposhnik, Linux Foundation
   * Raj Desai, IBM
   * Luciano Resende, IBM
-  * Jesse F Chen, IBM
   * Nitin Lamba, Ampool
   * Tanping Wang, IBM
   * Bikas Saha, Hortonworks
