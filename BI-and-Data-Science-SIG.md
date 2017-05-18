@@ -33,6 +33,7 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
 * Nitin Lamba, Ampool
 * Frank McQuillan, Pivotal
 * Moon Soo Lee, ZEPL
+* Jared Dean, SAS
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
