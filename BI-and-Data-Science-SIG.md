@@ -35,6 +35,9 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
 * Moon Soo Lee, ZEPL
 * Jared Dean, SAS
 * Bikas Saha, Hortonworks
+* Chris Larsen
+* David Freriks
+* Hugo Sheng
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
