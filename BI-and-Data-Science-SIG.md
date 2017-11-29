@@ -39,6 +39,7 @@ Finally, statistical/data science models can now run on Hadoop much more cost ef
 * David Freriks, Qlik
 * Hugo Sheng, Qlik
 * Ben Reyes, MicroStrategy
+* David Abbott, iFusion Analytics
 
 # Deliverable
 * Standardize a guideline for vendor so that they know how to put up a data science notebook
