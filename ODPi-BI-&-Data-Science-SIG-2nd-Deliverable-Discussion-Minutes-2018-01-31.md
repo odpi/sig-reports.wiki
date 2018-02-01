@@ -3,16 +3,16 @@
 **Time**: 17:00 EST
 
 **Attendees**
-Greg Wallace
-Cupid Chan
-John Mertic
-Hugo Sheng
-Chris Larsen
-Natasha Woods
-Nitin Lamba
-David Abbott
-Benjamin Reyes
-Moon Soo Lee
+* Greg Wallace
+* Cupid Chan
+* John Mertic
+* Hugo Sheng
+* Chris Larsen
+* Natasha Woods
+* Nitin Lamba
+* David Abbott
+* Benjamin Reyes
+* Moon Soo Lee
 
 **Minutes**
 - Linux Foundation Marketing team offers the support to BI & Data Science SIG and will send a survey to the team of what help may be useful
