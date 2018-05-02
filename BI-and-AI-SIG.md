@@ -1,7 +1,9 @@
+_This SIG was name BI & Data Science SIG. Due to shifting of the industry trend from Data Science which is more academic to AI, we change the name to BI & AI SIG on 2018-05-02_
+
 # Mission
 * Increase the interoperability for the BI vendors on Hadoop 
 * Propose an objective benchmark to evaluate the effectiveness of BI Tools on Hadoop
-* Promote practical guidelines on how to run Data Science model on Hadoop
+* Promote practical guidelines on how to run AI model on Hadoop
 
 # How to reach us
 * Subscribe our mailing list for this SIG: https://lists.odpi.org/mailman3/lists/odpi-sig-bi.lists.odpi.org/ 
@@ -21,7 +23,7 @@ As Hadoop becomes more and more popular, organizations start to invest on this n
 
 Therefore this SIG is help for bridging the gap so that BI Tool can sit harmoniously on top of Hadoop and RDBMS, yet providing the same, or even more, business insight to the BI users who has also Hadoop in the backend. From BI Vendor perspective, this SIG should help to find out an effective way for connecting and querying Hadoop without reinvent the wheel. From BI user perspective, this SIG should help to provide an objective guideline for evaluating the effective of a BI solution, and/or other related “middleman” technologies such as Apache Hive, Apache Drill, Presto, Apache Impala, Apache Phoenix… etc 
 
-Finally, statistical/data science models can now run on Hadoop much more cost effective than years ago. This result in fostering the convergence of traditional BI and Data Science disciplines (Machine Learning, Artificial Intelligence... etc). Hence, this SIG will also explore how this phenomenon is going to impact the Hadoop standard. 
+Finally, AI models can now run on Hadoop much more cost effective than years ago. This result in fostering the convergence of traditional BI and AI disciplines (Machine Learning, Deep Learning... etc). Hence, this SIG will also explore how this phenomenon is going to impact the Hadoop standard. 
 
 # SIG membership
 * Cupid Chan, 4C Decision (SIG Champion)
